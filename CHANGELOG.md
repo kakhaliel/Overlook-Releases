@@ -1,5 +1,11 @@
 # What's new in Overlook
 
+## v0.1.2 — 2026-12-01
+
+Fixed
+
+- Overlook could keep saying it was up to date after a new version came out. Update checks now always ask GitHub directly. If your Overlook says it's up to date, download this version once by hand; later versions will arrive on their own.
+
 ## v0.1.1 — 2026-11-25
 
 New
