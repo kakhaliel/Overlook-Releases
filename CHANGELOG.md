@@ -1,5 +1,9 @@
 # What's new in Overlook
 
+## v0.1.3 — 2026-12-08
+
+- Maintenance release: no changes you'll notice.
+
 ## v0.1.2 — 2026-12-01
 
 Fixed
